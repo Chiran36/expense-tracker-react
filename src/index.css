@@ -1,0 +1,197 @@
+/* @import "tailwindcss";
+
+body {
+    background-color: #f9f2f2;
+ Light gray body background 
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 50%;
+}
+
+.myBalance, .inputDisplay,.historyDisplay {
+    background-color: #fff;
+}
+
+.income-expense div {
+    background-color: #fff;
+}
+
+article p {
+    text-align: center;
+}
+
+.income,
+.expense {
+    padding: 5%
+}
+
+
+
+fieldset input,#transctionButton {
+    margin: 4px;
+    border: 1px solid #ccc;
+     grey border 
+    padding: 8px 12px;
+    outline: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+}
+
+#transctionButton{
+padding: 4px;
+
+}
+h2{
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+@media (max-width: 1090px) {
+ .container {
+    width: 70%;
+}
+}
+@media (max-width: 700px) {
+ .container {
+    width: 100%;
+}
+.myBalance, .inputDisplay,.historyDisplay {
+ width: 100%;
+}
+
+}
+@media (max-width: 400px) {
+
+fieldset input, #transctionButton {
+    margin: 2px;
+    border: 1px solid #ccc;
+   
+    padding: 0;
+    outline: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+}
+.income,
+.expense {
+    padding: 2%
+}
+
+}
+ */
+
+/*  new css */
+@import "tailwindcss";
+
+/* ===== GLOBAL FIX (IMPORTANT) ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== BASE STYLES ===== */
+body {
+    background-color: #f9f2f2;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 50%;
+}
+
+.myBalance,
+.inputDisplay,
+.historyDisplay {
+    background-color: #fff;
+}
+
+.income-expense div {
+    background-color: #fff;
+}
+
+article p {
+    text-align: center;
+}
+
+.income,
+.expense {
+    padding: 5%;
+}
+
+/* ===== FIELDSET FIX ===== */
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+/* ===== INPUT & BUTTON ===== */
+fieldset input,
+#transctionButton {
+    width: 100%;
+    max-width: 100%;
+    margin: 4px;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    outline: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#transctionButton {
+    padding: 4px;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1090px) {
+    .container {
+        width: 70%;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 100%;
+    }
+
+    .myBalance,
+    .inputDisplay,
+    .historyDisplay {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    fieldset input,
+    #transctionButton {
+        margin: 2px;
+        padding: 6px 8px;
+        font-size: 1rem;
+    }
+
+    .income,
+    .expense {
+        padding: 2%;
+        
+    }
+    .moneydiv{
+width: 100%;
+    }
+    
+}
